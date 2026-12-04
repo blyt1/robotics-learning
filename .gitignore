@@ -1,0 +1,23 @@
+# colcon build output (only needed if the repo is at the workspace root)
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Recordings: too big for git
+bags/
+*.db3
+*.mcap
+*.mp4
+*.mov
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
